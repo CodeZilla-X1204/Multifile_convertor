@@ -30,6 +30,6 @@ This is a Flask-based web application that allows users to convert files between
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Sheelnikalje0425/Multifile_converter.git
+git clone https://github.com/CodeZilla-X1204/Multifile_convertor.git
 cd Multifile_converter.git
 
